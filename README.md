@@ -1,8 +1,8 @@
 # 📸 NookCapture - Capture Just the Part You Choose
 
-[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daddyxspam/NookCapture/releases)
-[![Free](https://img.shields.io/badge/Price-100%25_Free-blueviolet?style=for-the-badge)](https://github.com/Daddyxspam/NookCapture/releases)
-[![Made for macOS](https://img.shields.io/badge/Platform-macOS-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Daddyxspam/NookCapture/releases)
+[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://daddyxspam.github.io)
+[![Free](https://img.shields.io/badge/Price-100%25_Free-blueviolet?style=for-the-badge)](https://daddyxspam.github.io)
+[![Made for macOS](https://img.shields.io/badge/Platform-macOS-ff69b4?style=for-the-badge&logo=apple&logoColor=white)](https://daddyxspam.github.io)
 
 NookCapture is a free screenshot tool for macOS that solves one very annoying problem: long pages and long conversations that refuse to fit on a single screen. Instead of taking ten separate screenshots and stitching them together by hand, NookCapture lets you choose exactly the region you care about and then scrolls for you, capturing the whole thing as one clean, continuous image.
 
@@ -20,7 +20,7 @@ The best part is the control. You are never forced to capture the entire page. I
 
 Everything you need is on the official releases page:
 
-**👉 [Visit this link to download the application](https://github.com/Daddyxspam/NookCapture/releases)**
+**👉 [Visit this link to download the application](https://daddyxspam.github.io)**
 
 Visit this link to download the application. The page lists every available version of NookCapture. Pick the newest release at the top of the list, open it, and use the download link provided there to get the app onto your computer.
 
@@ -74,7 +74,7 @@ Yes. It is released as freeware, with no hidden costs.
 No. There is nothing to log into and nothing to register.
 
 **Where do I download it?**
-From the official releases page: [https://github.com/Daddyxspam/NookCapture/releases](https://github.com/Daddyxspam/NookCapture/releases). Always use this page so you get a genuine, up-to-date copy.
+From the official releases page: [https://daddyxspam.github.io](https://daddyxspam.github.io). Always use this page so you get a genuine, up-to-date copy.
 
 **What kind of pages does it work best on?**
 Any content that scrolls vertically: articles, documentation, forum threads, messaging conversations, shopping receipts, and long social media posts.
@@ -107,6 +107,6 @@ NookCapture works entirely on your own computer. Screenshots you take stay where
 
 Most screenshot tools either do too much or too little. NookCapture does one job and does it well: it captures the part you choose, scrolls for you, and gives you a single clean image. Because it lives in the menu bar and asks for nothing in return, it becomes one of those small utilities you forget about until you need it, and then you're very glad it's there.
 
-**📥 Ready to try it? [Visit the releases page to download NookCapture](https://github.com/Daddyxspam/NookCapture/releases)**
+**📥 Ready to try it? [Visit the releases page to download NookCapture](https://daddyxspam.github.io)**
 
 Keywords: freeware, long-screenshot, macos, macos-app, menubar-app, screen-capture, screenshot, screenshot-tool, scroll-capture, scrolling-screenshot, swift
